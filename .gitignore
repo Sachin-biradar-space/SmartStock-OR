@@ -1,0 +1,33 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local database
+smartstock.db
+*.db
+
+# Sensitive files
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+scratch/
+*.log
+
+# Generated project reports
+SmartStock_OR_MCA_Project_Report.docx
+SmartStock_OR_MCA_Project_Report.pdf
+assemble_report.py
+build_full_report.py
+generate_full_report.py
+report_builder_part*.py
+verify_upgrade.py
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Report-only images
+report_assets/
